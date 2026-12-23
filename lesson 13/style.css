@@ -1,0 +1,54 @@
+ul{
+    list-style: square;
+    padding: 15px 25px;
+    border: 2px solid green;
+    /* list-style-image: url("../image/test.png") */
+    font-size: 20px;
+    background: #ffeeee;
+}
+
+ul li {
+    padding: 8px 16px;
+    border-bottom: 2px solid gray;
+}
+
+
+ol{
+    list-style-type: upper-roman;
+    padding: 15px;
+    background: #ffeeee;
+
+}
+
+ol li {
+    background: #ffeeee;
+    padding: 10px;
+    margin-left: 30px;
+}
+
+
+
+table {
+    border-collapse: collapse;
+
+}
+
+td, th{
+    border: 1px solid #ffeeee;
+    padding: 15px;
+
+}
+
+tbody tr:nth-chhild(odd) {
+    background-color:rgb(red, green, blue) ;
+}
+tbody tr:nth-child(even) {
+    background-color: rgb(rgb(0, 255, 149), rgb(0, 0, 0), rgb(77, 77, 201))
+}
+  /* overflow:scroll |hidden|visible|inherit */
+div{
+    overflow: scroll;
+    width: 200px;
+    height:200px;
+    background-color: #ffeeee;
+}
